@@ -1,0 +1,185 @@
+/* General layout */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9fafb;
+  color: #333;
+}
+
+#app {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Sidebar for users & rooms */
+#sidebar {
+  width: 240px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+#sidebar h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+#usersList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+  overflow-y: auto;
+}
+
+#usersList li {
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#usersList li:hover {
+  background: #f0f7ff;
+}
+
+/* Chat pane */
+#chatPane {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+}
+
+/* Room header */
+#roomTitle {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Messages area */
+#messages {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+#messages .message {
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: #f3f4f6;
+  line-height: 1.4;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+#messages .message strong {
+  color: #1d4ed8;
+}
+
+#messages .message small {
+  color: #777;
+  margin-left: 6px;
+  font-size: 11px;
+}
+
+/* Private message highlight */
+.message.private {
+  background: #fff3cd;
+  border-left: 4px solid #ff9800;
+  font-style: italic;
+}
+
+/* Form styling */
+#msgForm {
+  display: flex;
+  margin-top: 10px;
+}
+
+#msgInput {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+#msgInput:focus {
+  border-color: #1d4ed8;
+  box-shadow: 0 0 4px rgba(29, 78, 216, 0.3);
+}
+
+#msgForm button {
+  padding: 10px 16px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #1d4ed8;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#msgForm button:hover {
+  background: #2563eb;
+}
+
+/* Room input */
+#roomInput {
+  width: calc(100% - 90px);
+  padding: 8px;
+  margin-right: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+#joinBtn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #16a34a;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#joinBtn:hover {
+  background: #15803d;
+}
+
+/* Logout button */
+#logoutBtn {
+  margin-top: 15px;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #dc2626;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#logoutBtn:hover {
+  background: #b91c1c;
+}
